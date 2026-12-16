@@ -42,7 +42,7 @@ flowchart TD
 | الحاجة | المستخدم |
 |---|---|
 | ASP.NET Core 10 Web API | الـ API نفسه |
-| Entity Framework Core 8 | الوصول لقاعدة البيانات |
+| Entity Framework Core 10 | الوصول لقاعدة البيانات |
 | SQL Server (LocalDB) | قاعدة البيانات الأساسية |
 | SQLite | بديل يشتغل من غير أي إعداد، ومستخدم في الاختبارات |
 | ASP.NET Identity + JWT | المستخدمين والصلاحيات |
@@ -87,7 +87,7 @@ flowchart TD
    ولو حبيت تعمل قاعدة البيانات بنفسك:
 
    ```bash
-   dotnet tool install --global dotnet-ef --version 8.0.34
+   dotnet tool install --global dotnet-ef --version 10.0.16
    dotnet ef database update --project src/SalesInventory.Infrastructure --startup-project src/SalesInventory.WebAPI
    ```
 
